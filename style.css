@@ -77,8 +77,8 @@ main {
         overflow-wrap: break-word;
     }
 
-    .nav-item {
-        font-size: 25px;
+     .nav-item {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     }
 
     img {
