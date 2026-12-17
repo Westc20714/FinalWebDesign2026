@@ -1,6 +1,53 @@
 img {
-    max-width: 100%;
+    max-width: 50%;
+    max-height: 50%;
     height: auto;
     display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px solid black;
 }
-  
+
+header {
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+main {
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.card {
+    width: 800px; 
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+}
+
+.img-fluid {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+}
+
+.card-body {
+    width: 800px;
+    padding: 20px 30px;
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+}
+
+.card-text {
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 25px;
+}
+
+.nav-item {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+}
